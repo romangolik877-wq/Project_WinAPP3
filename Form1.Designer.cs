@@ -1,12 +1,13 @@
 ﻿using System.Drawing;
 using System;
+using System.Windows.Forms;
 
 namespace WinAPP3
 {
-    partial class Form1
+    partial class Form1 : Form
     {
         
-        private Point[] points;
+        private Point[] points1;
 
         /// <summary>
         /// Обязательная переменная конструктора.
